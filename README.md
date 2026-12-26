@@ -1,30 +1,87 @@
-![MasterHead](https://github.com/rk-poddar/Images/blob/main/Banner_Img.gif)
-<h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/>, I'm Rahul Kumar</h1> <br/>
 
-# 💫 About Me: [![](https://visitcount.itsvg.in/api?id=rk-poddar&icon=5&color=0)](https://visitcount.itsvg.in)
- 🌱 I’m currently learning **Java**<br> 💬 Ask me about **Python, Java, HTML, CSS, MySQL**<br> 📫 How to reach me **contactat.rahulkumar@gmail.com**<br> ⚡ **Develop your skills to make the right decisions..!** <br/>
- 
-<img align="right" alt="Coding" width="400" src="https://github.com/rk-poddar/Images/blob/main/Sidebar_Img.gif" />
+<div align="center">
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/nFjn95H5) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rk-poddar) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@techisource) 
+# Rahul Kumar
 
-## 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+### Software Development Engineer II | AI Engineer
 
-## ⚙️ Tools:
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </p>
+Building scalable SaaS applications and intelligent AI-powered solutions.
 
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=rk-poddar&theme=blue-green&hide_border=true&include_all_commits=true&show_icons=true&count_private=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=rk-poddar&theme=blue-green&hide_border=true&include_all_commits=true&count_private=false&layout=compact&langs_count=7)
-![](https://github-readme-streak-stats.herokuapp.com/?user=rk-poddar&theme=blue-green&hide_border=true)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/rk-poddar)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:contactat.rahulkumar@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=flat&logo=github)](https://github.com/rk-poddar)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=rk-poddar&theme=radical&no-frame=true&no-bg=false&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+</div>
 
 ---
 
+## 👨‍💻 About Me
+
+I'm an SDE-2 and founding team member at Fleetcodes, passionate about building scalable products and solving real-world engineering challenges.
+
+- Building modern web applications using React.js, Next.js and TypeScript.
+- Developing AI-powered applications using Python and Amazon Bedrock.
+- Exploring RAG pipelines, LLMs and multi-agent architectures.
+- Interested in frontend architecture, performance optimization and cloud-native systems.
+- Using AI development tools like Claude Code, Cursor and OpenAI Codex.
+
+## 🛠️ Tech Stack
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
+
+**Backend & Cloud**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat&logo=awslambda&logoColor=white)
+![S3](https://img.shields.io/badge/Amazon_S3-569A31?style=flat&logo=amazons3&logoColor=white)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
+
+**Generative AI**
+
+![Amazon Bedrock](https://img.shields.io/badge/Amazon_Bedrock-232F3E?style=flat&logo=amazonaws)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
+![RAG](https://img.shields.io/badge/RAG-6C47FF?style=flat)
+![LLMs](https://img.shields.io/badge/LLMs-0A7EA4?style=flat)
+![Strands Agents](https://img.shields.io/badge/Strands_Agents-232F3E?style=flat)
+
+**Developer Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat)
+
+## 🚀 Featured Projects
+
+### 1. Multi-Agent Conversational AI Platform
+- Built a multi-agent platform using supervisor-agent orchestration.
+- Integrated documents, SQL databases and controlled internet search.
+- Implemented RAG-based ingestion and metadata-driven retrieval.
+- **Tech:** Python, Amazon Bedrock, Strands Agents, LangChain, AWS, DynamoDB.
+
+### 2. RAG-Based Documentation Chatbot
+- Developed a conversational assistant for API documentation, FAQs and technical queries.
+- Integrated knowledge-base retrieval for contextual answers.
+- **Tech:** Amazon Bedrock, AWS Lambda, API Gateway, Vector Databases.
+
+### 3. Travel Advisory AI Agent
+- Built an AI-powered travel advisory application.
+- Integrated LLMs and knowledge-base retrieval for contextual recommendations.
+- **Tech:** React.js, Next.js, Python, Amazon Bedrock, AWS.
+
+---
+
+<div align="center">
+
+### 💡 Build. Learn. Innovate.
+
+*Always exploring better ways to build software and AI-powered products.*
+
+</div>
